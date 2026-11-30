@@ -5,7 +5,7 @@ Estudiante de **2º de Desarrollo de Aplicaciones Multiplataforma (DAM)**. Me gu
 - 📱 Ahora mismo: desarrollando una app **Android con Jetpack Compose** en equipo, para un cliente real (alumnas de Integración Social)
 - 🌱 Aprendiendo: Kotlin, Angular y buenas prácticas de arquitectura
 - 🔎 Busco: prácticas (FCT) / primer empleo como desarrollador
-- 📫 Contacto: [tu-email@ejemplo.com](mailto:tu-email@ejemplo.com) · [LinkedIn](https://www.linkedin.com/in/tu-usuario)
+- 📫 Contacto: [danieldeltv@gmail.com](mailto:tu-email@ejemplo.com)
 
 ## 🛠️ Tecnologías
 
