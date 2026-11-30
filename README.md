@@ -31,8 +31,6 @@ Estudiante de **2º de Desarrollo de Aplicaciones Multiplataforma (DAM)**. Me gu
 | **Música urbana** | App de escritorio con tabla de canciones, comparador de artistas y quiz de audio. | Python · PyQt5 |
 | **Calendario Moodle** | Calendario personal conectado a Moodle para organizar entregas. | — |
 
-> Sustituye los nombres sin enlace por el enlace a su repositorio en cuanto los subas.
-
 ---
 
 <sub>💡 Siempre abierto a feedback sobre mi código. Si algo se puede hacer mejor, ¡abre un issue!</sub>
